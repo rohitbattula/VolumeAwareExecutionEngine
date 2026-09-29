@@ -1,0 +1,22 @@
+# CLion
+.idea/
+
+# CMake build folders
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# Compiled files
+*.o
+*.out
+*.exe
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# OS/editor
+.DS_Store
+*.swp
